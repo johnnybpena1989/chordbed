@@ -11,8 +11,11 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:8080](http://localhost:8080).
+Dev prefers **port 8080**. If that port is busy, Vite uses the next free one. To pick a port yourself:
 
+```bash
+PORT=3000 npm run dev
+```
 - **Upload song** or **Load sample mix**
 - Play the chord bed on a piano roll
 - Toggle melody, voicing, and FluidR3 instruments
